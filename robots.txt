@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bikeshwithacca1.github.io/My-ACCA-WITH--Bikesh/sitemap.xml
